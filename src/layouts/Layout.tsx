@@ -73,7 +73,7 @@ function Footer() {
         <nav className="footer-links" aria-label="Informações do projeto">
           <Link to="/sobre">Sobre o projeto</Link>
           <Link to="/sobre#referencias">Referências</Link>
-          <Link to="/sobre#acessibilidade">Acessibilidade e privacidade</Link>
+          <Link to="/sobre#acessibilidade">Acessibilidade</Link>
         </nav>
         <div className="footer-feedback">
           {url ? (

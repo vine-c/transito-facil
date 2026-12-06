@@ -35,10 +35,8 @@ export function About() {
           </div>
         </section>
         <section className="surface about-panel" id="acessibilidade" tabIndex={-1}>
-          <h2>Acessibilidade e privacidade</h2>
+          <h2>Acessibilidade</h2>
           <p>Você pode navegar pelo teclado, pular o menu e identificar acertos e erros pelo texto. As placas têm descrições para leitores de tela e a interface respeita a preferência por movimento reduzido.</p>
-          <p>O acesso é gratuito e dispensamos cadastro e dados pessoais. A categoria escolhida e os resultados ficam no armazenamento local do navegador (LocalStorage). Você pode excluir as tentativas pela página de histórico.</p>
-          <p>O botão de avaliação só abre um formulário externo quando seu link estiver configurado. Responder é voluntário.</p>
         </section>
         <section className="surface about-panel" id="referencias" tabIndex={-1}>
           <h2>Referências educativas</h2>
