@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <path fill="#fff" d="M36 2h48l34 34v48l-34 34H36L2 84V36z"/>
+  <path fill="#c82434" d="M38 6h44l32 32v44l-32 32H38L6 82V38z"/>
+  <text x="60" y="71" fill="#fff" font-family="Arial,sans-serif" font-size="34" font-weight="700" text-anchor="middle">PARE</text>
+</svg>
