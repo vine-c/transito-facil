@@ -1,8 +1,9 @@
 import { render, screen, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { MemoryRouter } from 'react-router-dom'
-import { describe, expect, it } from 'vitest'
+import { describe, expect, it, vi } from 'vitest'
 import { App } from '../App'
+import * as config from '../config/site'
 import { questions } from '../data/questions'
 import { scenarios } from '../data/scenarios'
 import { signs } from '../data/signs'
@@ -147,7 +148,16 @@ describe('Atividades e navegação', () => {
     expect(readHistory().results).toHaveLength(0)
   })
 
+  it('abre o formulário de avaliação configurado em uma nova aba', () => {
+    open('/')
+    const feedback = screen.getByRole('link', { name: /Avaliar a plataforma/ })
+    expect(feedback).toHaveAttribute('href', config.siteConfig.feedbackUrl)
+    expect(feedback).toHaveAttribute('target', '_blank')
+    expect(feedback).toHaveAttribute('rel', 'noopener noreferrer')
+  })
+
   it('avisa quando a avaliação ainda está indisponível sem apresentar formulário', async () => {
+    vi.spyOn(config, 'getFeedbackUrl').mockReturnValue(null)
     const user = open('/')
     const feedback = screen.getByRole('button', { name: 'Avaliar a plataforma' })
     expect(feedback).toHaveAttribute('aria-expanded', 'false')
